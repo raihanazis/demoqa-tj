@@ -1,0 +1,16 @@
+{
+  "name": "cypress-webtables-pom",
+  "version": "1.0.0",
+  "description": "Technical Test - Cypress Automation (POM) - PT Transportasi Jakarta",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "test:webtables": "cypress run --spec cypress/e2e/webtables.cy.js",
+    "test:bonus": "cypress run --spec \"cypress/e2e/droppable.cy.js,cypress/e2e/resizable.cy.js\""
+  },
+  "devDependencies": {
+    "cypress": "^15.17.0",
+    "cypress-real-events": "^1.15.0",
+    "papaparse": "^5.4.1"
+  }
+}
